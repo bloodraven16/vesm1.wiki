@@ -1,0 +1,1 @@
+# slíyng á verkefni 1
